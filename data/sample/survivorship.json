@@ -1,0 +1,14 @@
+{
+  "attributes": {
+    "address": "most-recent",
+    "dob": "source-priority",
+    "email": "most-recent",
+    "full_name": "source-priority",
+    "phone": "most-complete"
+  },
+  "source_priority": [
+    "crm",
+    "billing",
+    "web"
+  ]
+}
