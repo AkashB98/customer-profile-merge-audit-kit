@@ -1,0 +1,80 @@
+{
+  "checks": [
+    {
+      "detail": "41",
+      "name": "people_count_41",
+      "passed": true
+    },
+    {
+      "detail": "0.9494",
+      "name": "precision_pinned",
+      "passed": true
+    },
+    {
+      "detail": "0.9259",
+      "name": "recall_pinned",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "one_false_merge_cluster",
+      "passed": true
+    },
+    {
+      "detail": "Maya Patel, Rohan Patel",
+      "name": "false_merge_named_patel_household",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "missed_merges_exactly_three",
+      "passed": true
+    },
+    {
+      "detail": "Elena Ruiz, Nina Brooks",
+      "name": "stale_address_exactly_two",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "stale_address_rule_named_most_recent",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "stale_phone_most_complete",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "wrong_name_source_priority",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "split_recommended_not_executed",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "name": "provenance_complete",
+      "passed": true
+    },
+    {
+      "detail": "8",
+      "name": "eight_defects_planted",
+      "passed": true
+    }
+  ],
+  "dataset_seed": 42,
+  "golden_count": 43,
+  "passed": 13,
+  "scores": {
+    "precision": 0.9494,
+    "predicted_pairs": 79,
+    "recall": 0.9259,
+    "true_positive_pairs": 75,
+    "truth_pairs": 81
+  },
+  "total": 13
+}
