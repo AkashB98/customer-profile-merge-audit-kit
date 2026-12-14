@@ -1,0 +1,545 @@
+{
+  "defects": [
+    {
+      "detail": "Two different people share patel.household@example.com; the exact-email rule merges them.",
+      "id": "D1",
+      "kind": "false_merge",
+      "people": [
+        "Maya Patel",
+        "Rohan Patel"
+      ]
+    },
+    {
+      "detail": "CRM address is newest by updated_at but stale; most-recent survivorship picks it.",
+      "id": "D2",
+      "kind": "stale_address",
+      "people": [
+        "Elena Ruiz"
+      ]
+    },
+    {
+      "detail": "CRM address is newest by updated_at but stale; most-recent survivorship picks it.",
+      "id": "D3",
+      "kind": "stale_address",
+      "people": [
+        "Nina Brooks"
+      ]
+    },
+    {
+      "detail": "Web record uses a work email and has no declared key, so neither rule links it.",
+      "id": "D4",
+      "kind": "missed_merge",
+      "people": [
+        "Samir Khan"
+      ]
+    },
+    {
+      "detail": "CRM record uses an alternate email and has no declared key, so neither rule links it.",
+      "id": "D5",
+      "kind": "missed_merge",
+      "people": [
+        "Grace Liu"
+      ]
+    },
+    {
+      "detail": "Web record uses a nickname email and has no declared key, so neither rule links it.",
+      "id": "D6",
+      "kind": "missed_merge",
+      "people": [
+        "Tomas Rivera"
+      ]
+    },
+    {
+      "detail": "The most-complete record carries an old phone; most-complete survivorship picks it.",
+      "id": "D7",
+      "kind": "stale_phone",
+      "people": [
+        "David Osei"
+      ]
+    },
+    {
+      "detail": "CRM carries an abbreviated name; source-priority survivorship picks it over the full billing name.",
+      "id": "D8",
+      "kind": "incomplete_name",
+      "people": [
+        "Priya Nair"
+      ]
+    }
+  ],
+  "people": {
+    "P001": {
+      "current_address": "100 Main St, Austin, TX 78700",
+      "declared_key": "CUST-1000",
+      "dob": "1980-01-15",
+      "email": "amelia.sharma@example.com",
+      "full_name": "Amelia Sharma",
+      "person_id": "P001",
+      "phone": "512-555-1000"
+    },
+    "P002": {
+      "current_address": "101 Main St, Austin, TX 78701",
+      "declared_key": "CUST-1001",
+      "dob": "1981-02-15",
+      "email": "noah.johnson@example.com",
+      "full_name": "Noah Johnson",
+      "person_id": "P002",
+      "phone": "512-555-1001"
+    },
+    "P003": {
+      "current_address": "102 Main St, Austin, TX 78702",
+      "declared_key": "CUST-1002",
+      "dob": "1982-03-15",
+      "email": "priya.kim@example.com",
+      "full_name": "Priya Kim",
+      "person_id": "P003",
+      "phone": "512-555-1002"
+    },
+    "P004": {
+      "current_address": "103 Main St, Austin, TX 78703",
+      "declared_key": "CUST-1003",
+      "dob": "1983-04-15",
+      "email": "marcus.garcia@example.com",
+      "full_name": "Marcus Garcia",
+      "person_id": "P004",
+      "phone": "512-555-1003"
+    },
+    "P005": {
+      "current_address": "104 Main St, Austin, TX 78704",
+      "declared_key": "CUST-1004",
+      "dob": "1984-05-15",
+      "email": "sofia.novak@example.com",
+      "full_name": "Sofia Novak",
+      "person_id": "P005",
+      "phone": "512-555-1004"
+    },
+    "P006": {
+      "current_address": "105 Main St, Austin, TX 78705",
+      "declared_key": "CUST-1005",
+      "dob": "1985-06-15",
+      "email": "liam.brown@example.com",
+      "full_name": "Liam Brown",
+      "person_id": "P006",
+      "phone": "512-555-1005"
+    },
+    "P007": {
+      "current_address": "106 Main St, Austin, TX 78706",
+      "declared_key": "CUST-1006",
+      "dob": "1986-07-15",
+      "email": "chen.wei@example.com",
+      "full_name": "Chen Wei",
+      "person_id": "P007",
+      "phone": "512-555-1006"
+    },
+    "P008": {
+      "current_address": "107 Main St, Austin, TX 78707",
+      "declared_key": "CUST-1007",
+      "dob": "1987-08-15",
+      "email": "fatima.haddad@example.com",
+      "full_name": "Fatima Haddad",
+      "person_id": "P008",
+      "phone": "512-555-1007"
+    },
+    "P009": {
+      "current_address": "108 Main St, Austin, TX 78708",
+      "declared_key": "CUST-1008",
+      "dob": "1988-09-15",
+      "email": "owen.doyle@example.com",
+      "full_name": "Owen Doyle",
+      "person_id": "P009",
+      "phone": "512-555-1008"
+    },
+    "P010": {
+      "current_address": "109 Main St, Austin, TX 78709",
+      "declared_key": "CUST-1009",
+      "dob": "1989-01-15",
+      "email": "isla.frost@example.com",
+      "full_name": "Isla Frost",
+      "person_id": "P010",
+      "phone": "512-555-1009"
+    },
+    "P011": {
+      "current_address": "110 Main St, Austin, TX 78700",
+      "declared_key": "CUST-1010",
+      "dob": "1990-02-15",
+      "email": "diego.mendez@example.com",
+      "full_name": "Diego Mendez",
+      "person_id": "P011",
+      "phone": "512-555-1010"
+    },
+    "P012": {
+      "current_address": "111 Main St, Austin, TX 78701",
+      "declared_key": "CUST-1011",
+      "dob": "1991-03-15",
+      "email": "hana.sato@example.com",
+      "full_name": "Hana Sato",
+      "person_id": "P012",
+      "phone": "512-555-1011"
+    },
+    "P013": {
+      "current_address": "112 Main St, Austin, TX 78702",
+      "declared_key": "CUST-1012",
+      "dob": "1992-04-15",
+      "email": "victor.lindqvist@example.com",
+      "full_name": "Victor Lindqvist",
+      "person_id": "P013",
+      "phone": "512-555-1012"
+    },
+    "P014": {
+      "current_address": "113 Main St, Austin, TX 78703",
+      "declared_key": "CUST-1013",
+      "dob": "1993-05-15",
+      "email": "lena.kowalski@example.com",
+      "full_name": "Lena Kowalski",
+      "person_id": "P014",
+      "phone": "512-555-1013"
+    },
+    "P015": {
+      "current_address": "114 Main St, Austin, TX 78704",
+      "declared_key": "CUST-1014",
+      "dob": "1994-06-15",
+      "email": "omar.aziz@example.com",
+      "full_name": "Omar Aziz",
+      "person_id": "P015",
+      "phone": "512-555-1014"
+    },
+    "P016": {
+      "current_address": "115 Main St, Austin, TX 78705",
+      "declared_key": "CUST-1015",
+      "dob": "1995-07-15",
+      "email": "tara.murphy@example.com",
+      "full_name": "Tara Murphy",
+      "person_id": "P016",
+      "phone": "512-555-1015"
+    },
+    "P017": {
+      "current_address": "116 Main St, Austin, TX 78706",
+      "declared_key": "CUST-1016",
+      "dob": "1996-08-15",
+      "email": "felix.brandt@example.com",
+      "full_name": "Felix Brandt",
+      "person_id": "P017",
+      "phone": "512-555-1016"
+    },
+    "P018": {
+      "current_address": "117 Main St, Austin, TX 78707",
+      "declared_key": "CUST-1017",
+      "dob": "1997-09-15",
+      "email": "ruth.okafor@example.com",
+      "full_name": "Ruth Okafor",
+      "person_id": "P018",
+      "phone": "512-555-1017"
+    },
+    "P019": {
+      "current_address": "118 Main St, Austin, TX 78708",
+      "declared_key": "CUST-1018",
+      "dob": "1998-01-15",
+      "email": "andre.costa@example.com",
+      "full_name": "Andre Costa",
+      "person_id": "P019",
+      "phone": "512-555-1018"
+    },
+    "P020": {
+      "current_address": "119 Main St, Austin, TX 78709",
+      "declared_key": "CUST-1019",
+      "dob": "1999-02-15",
+      "email": "mina.park@example.com",
+      "full_name": "Mina Park",
+      "person_id": "P020",
+      "phone": "512-555-1019"
+    },
+    "P021": {
+      "current_address": "120 Main St, Austin, TX 78700",
+      "declared_key": "CUST-1020",
+      "dob": "1980-03-15",
+      "email": "jonas.berg@example.com",
+      "full_name": "Jonas Berg",
+      "person_id": "P021",
+      "phone": "512-555-1020"
+    },
+    "P022": {
+      "current_address": "121 Main St, Austin, TX 78701",
+      "declared_key": "CUST-1021",
+      "dob": "1981-04-15",
+      "email": "clara.moreau@example.com",
+      "full_name": "Clara Moreau",
+      "person_id": "P022",
+      "phone": "512-555-1021"
+    },
+    "P023": {
+      "current_address": "122 Main St, Austin, TX 78702",
+      "declared_key": "CUST-1022",
+      "dob": "1982-05-15",
+      "email": "ravi.iyer@example.com",
+      "full_name": "Ravi Iyer",
+      "person_id": "P023",
+      "phone": "512-555-1022"
+    },
+    "P024": {
+      "current_address": "123 Main St, Austin, TX 78703",
+      "declared_key": "CUST-1023",
+      "dob": "1983-06-15",
+      "email": "nadia.hassan@example.com",
+      "full_name": "Nadia Hassan",
+      "person_id": "P024",
+      "phone": "512-555-1023"
+    },
+    "P025": {
+      "current_address": "124 Main St, Austin, TX 78704",
+      "declared_key": "CUST-1024",
+      "dob": "1984-07-15",
+      "email": "peter.novak@example.com",
+      "full_name": "Peter Novak",
+      "person_id": "P025",
+      "phone": "512-555-1024"
+    },
+    "P026": {
+      "current_address": "125 Main St, Austin, TX 78705",
+      "declared_key": "CUST-1025",
+      "dob": "1985-08-15",
+      "email": "anya.petrova@example.com",
+      "full_name": "Anya Petrova",
+      "person_id": "P026",
+      "phone": "512-555-1025"
+    },
+    "P027": {
+      "current_address": "126 Main St, Austin, TX 78706",
+      "declared_key": "CUST-1026",
+      "dob": "1986-09-15",
+      "email": "silas.grant@example.com",
+      "full_name": "Silas Grant",
+      "person_id": "P027",
+      "phone": "512-555-1026"
+    },
+    "P028": {
+      "current_address": "127 Main St, Austin, TX 78707",
+      "declared_key": "CUST-1027",
+      "dob": "1987-01-15",
+      "email": "dana.novak@example.com",
+      "full_name": "Dana Novak",
+      "person_id": "P028",
+      "phone": "512-555-1027"
+    },
+    "P029": {
+      "current_address": "128 Main St, Austin, TX 78708",
+      "declared_key": "CUST-1028",
+      "dob": "1988-02-15",
+      "email": "hugo.reyes@example.com",
+      "full_name": "Hugo Reyes",
+      "person_id": "P029",
+      "phone": "512-555-1028"
+    },
+    "P030": {
+      "current_address": "129 Main St, Austin, TX 78709",
+      "declared_key": "CUST-1029",
+      "dob": "1989-03-15",
+      "email": "iris.falk@example.com",
+      "full_name": "Iris Falk",
+      "person_id": "P030",
+      "phone": "512-555-1029"
+    },
+    "P031": {
+      "current_address": "130 Main St, Austin, TX 78700",
+      "declared_key": "CUST-1030",
+      "dob": "1990-04-15",
+      "email": "karl.berg@example.com",
+      "full_name": "Karl Berg",
+      "person_id": "P031",
+      "phone": "512-555-1030"
+    },
+    "P032": {
+      "current_address": "131 Main St, Austin, TX 78701",
+      "declared_key": "CUST-1031",
+      "dob": "1991-05-15",
+      "email": "lila.nair@example.com",
+      "full_name": "Lila Nair",
+      "person_id": "P032",
+      "phone": "512-555-1031"
+    },
+    "P033": {
+      "current_address": "21 Rosewood Dr, Houston, TX 77001",
+      "declared_key": "CUST-2001",
+      "dob": "1992-03-04",
+      "email": "maya.patel@example.com",
+      "full_name": "Maya Patel",
+      "person_id": "P033",
+      "phone": "713-555-2001"
+    },
+    "P034": {
+      "current_address": "21 Rosewood Dr, Houston, TX 77001",
+      "declared_key": "CUST-2002",
+      "dob": "1990-07-19",
+      "email": "rohan.patel@example.com",
+      "full_name": "Rohan Patel",
+      "person_id": "P034",
+      "phone": "713-555-2002"
+    },
+    "P035": {
+      "current_address": "88 New River Rd, Dallas, TX 75201",
+      "declared_key": "CUST-2003",
+      "dob": "1988-11-02",
+      "email": "elena.ruiz@example.com",
+      "full_name": "Elena Ruiz",
+      "person_id": "P035",
+      "phone": "214-555-2003"
+    },
+    "P036": {
+      "current_address": "400 Freshwater Ave, Fort Worth, TX 76102",
+      "declared_key": "CUST-2004",
+      "dob": "1995-05-27",
+      "email": "nina.brooks@example.com",
+      "full_name": "Nina Brooks",
+      "person_id": "P036",
+      "phone": "817-555-2004"
+    },
+    "P037": {
+      "current_address": "77 Cedar St, Plano, TX 75023",
+      "declared_key": "CUST-2005",
+      "dob": "1985-09-09",
+      "email": "samir.khan@example.com",
+      "full_name": "Samir Khan",
+      "person_id": "P037",
+      "phone": "972-555-2005"
+    },
+    "P038": {
+      "current_address": "15 Willow Way, Irving, TX 75038",
+      "declared_key": "CUST-2006",
+      "dob": "1993-01-30",
+      "email": "grace.liu@example.com",
+      "full_name": "Grace Liu",
+      "person_id": "P038",
+      "phone": "972-555-2006"
+    },
+    "P039": {
+      "current_address": "230 Palm Blvd, Austin, TX 78704",
+      "declared_key": "CUST-2007",
+      "dob": "1991-12-12",
+      "email": "tomas.rivera@example.com",
+      "full_name": "Tomas Rivera",
+      "person_id": "P039",
+      "phone": "512-555-2007"
+    },
+    "P040": {
+      "current_address": "61 Harbor St, Dallas, TX 75207",
+      "declared_key": "CUST-2008",
+      "dob": "1987-06-18",
+      "email": "david.osei@example.com",
+      "full_name": "David Osei",
+      "person_id": "P040",
+      "phone": "214-555-2008"
+    },
+    "P041": {
+      "current_address": "300 Lakeview Ter, Austin, TX 78746",
+      "declared_key": "CUST-2009",
+      "dob": "1994-08-23",
+      "email": "priya.nair@example.com",
+      "full_name": "Priya Nair",
+      "person_id": "P041",
+      "phone": "512-555-2009"
+    }
+  },
+  "record_person": {
+    "R001": "P001",
+    "R002": "P001",
+    "R003": "P001",
+    "R004": "P002",
+    "R005": "P002",
+    "R006": "P003",
+    "R007": "P003",
+    "R008": "P003",
+    "R009": "P004",
+    "R010": "P004",
+    "R011": "P005",
+    "R012": "P005",
+    "R013": "P005",
+    "R014": "P006",
+    "R015": "P006",
+    "R016": "P007",
+    "R017": "P007",
+    "R018": "P007",
+    "R019": "P008",
+    "R020": "P008",
+    "R021": "P009",
+    "R022": "P009",
+    "R023": "P009",
+    "R024": "P010",
+    "R025": "P010",
+    "R026": "P011",
+    "R027": "P011",
+    "R028": "P011",
+    "R029": "P012",
+    "R030": "P012",
+    "R031": "P013",
+    "R032": "P013",
+    "R033": "P013",
+    "R034": "P014",
+    "R035": "P014",
+    "R036": "P015",
+    "R037": "P015",
+    "R038": "P015",
+    "R039": "P016",
+    "R040": "P016",
+    "R041": "P017",
+    "R042": "P017",
+    "R043": "P017",
+    "R044": "P018",
+    "R045": "P018",
+    "R046": "P019",
+    "R047": "P019",
+    "R048": "P019",
+    "R049": "P020",
+    "R050": "P020",
+    "R051": "P021",
+    "R052": "P021",
+    "R053": "P021",
+    "R054": "P022",
+    "R055": "P022",
+    "R056": "P023",
+    "R057": "P023",
+    "R058": "P023",
+    "R059": "P024",
+    "R060": "P024",
+    "R061": "P025",
+    "R062": "P025",
+    "R063": "P025",
+    "R064": "P026",
+    "R065": "P026",
+    "R066": "P027",
+    "R067": "P027",
+    "R068": "P027",
+    "R069": "P028",
+    "R070": "P028",
+    "R071": "P029",
+    "R072": "P029",
+    "R073": "P029",
+    "R074": "P030",
+    "R075": "P030",
+    "R076": "P031",
+    "R077": "P031",
+    "R078": "P031",
+    "R079": "P032",
+    "R080": "P032",
+    "R081": "P033",
+    "R082": "P033",
+    "R083": "P034",
+    "R084": "P034",
+    "R085": "P035",
+    "R086": "P035",
+    "R087": "P035",
+    "R088": "P036",
+    "R089": "P036",
+    "R090": "P037",
+    "R091": "P037",
+    "R092": "P037",
+    "R093": "P038",
+    "R094": "P038",
+    "R095": "P038",
+    "R096": "P039",
+    "R097": "P039",
+    "R098": "P039",
+    "R099": "P040",
+    "R100": "P040",
+    "R101": "P041",
+    "R102": "P041"
+  },
+  "seed": 42
+}
